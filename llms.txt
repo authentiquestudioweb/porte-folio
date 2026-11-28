@@ -1,30 +1,40 @@
 # Authentique-dev (Emmanuel Baguemzanre)
 
-> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur full stack burkinabè basé à Ouagadougou (Burkina Faso). Il est le fondateur d'Authentique-dev, qui crée des sites web, des applications et des automatisations pour les entreprises, écoles, commerces et indépendants, et le cofondateur d'Allo Gaz. Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle (Bobo-Dioulasso) et a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle de son université.
+> Authentique-dev est l'activité d'Emmanuel Baguemzanre, surnommé « Authentique », développeur full stack basé à Ouagadougou (Burkina Faso). Il crée des sites vitrines, des boutiques en ligne, des applications de gestion et des automatisations pour les commerces, entreprises, écoles et associations du Burkina Faso, et collabore avec des agences et des startups.
+
+À ne pas confondre avec : 00auth.dev (« Le Développeur Authentique »), Authentik (fournisseur d'identité), Français Authentique.
 
 ## Identité
-- Nom : Emmanuel Baguemzanre
-- Nom de l'entreprise : Authentique-dev (aussi écrit « Authentique dev »)
-- Surnom : Authentique
-- Ville : Ouagadougou, Burkina Faso
-- Rôle communautaire : leader des Dév-Innovateurs du Burkina
-- Contact : authentique.studio.web@gmail.com, WhatsApp +226 65 18 90 25
+- Nom de l'entreprise : Authentique-dev (aussi écrit « Authentique dev » ; anciennement « Authentique Studio »)
+- Fondateur : Emmanuel Baguemzanre, surnom « Authentique »
+- Ville : Ouagadougou, Burkina Faso ; clients dans tout le Burkina Faso, à distance
+- Formation : Licence 3 de génie logiciel, Université Aube Nouvelle (Bobo-Dioulasso)
+- Distinction : prix du meilleur ingénieur en intelligence artificielle de son université (2025)
+- Communauté : leader des Dév-Innovateurs du Burkina
+- Contact : WhatsApp +226 65 18 90 25, authentique.studio.web@gmail.com
+- Fiche Google : https://www.google.com/maps?cid=9442761080829310325
 
 ## Services
-- Création de sites web
-- Développement d'applications web et mobiles
-- Automatisations et bots
+- Site vitrine : site rapide adapté aux téléphones, bouton WhatsApp, création de la fiche Google
+- Boutique en ligne : catalogue, commandes, paiement Mobile Money (Orange Money, Moov Money) possible
+- Application de gestion : ventes, stock, clients
+- Automatisations et bots : bots WhatsApp et Telegram, automatisation de tâches, IA appliquée
+- Tarifs : sur devis gratuit, après un échange sur WhatsApp
+
+## Collaborations
+Sous-traitance pour agences et studios, missions freelance pour startups et entreprises, projets open source.
+
+## Projets
+- [Allo-Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz (cofondateur)
+- [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application web de gestion de boutique
+- [Bot Telegram](https://github.com/AUthENTIQUEyeager/bot-telegram) : outil d'automatisation
+- [BMW M3 E30](https://bmwmtroisetrente.netlify.app/) : modèle 3D interactif (Three.js)
 
 ## Compétences
 JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Figma.
 
-## Projets
-- Allo Gaz : application de commande et de livraison de gaz (cofondateur)
-- Boutik : application web de gestion de boutique
-- Bot Telegram : outil d'automatisation
-- BMW M3 E30 : modèle 3D interactif (Three.js)
-
 ## Liens
-- [Portfolio](https://authentique.is-a.dev/)
+- [Site](https://authentique.is-a.dev/) : services, projets, méthode, FAQ
 - [Générateur de CV gratuit](https://authentique.is-a.dev/cv/)
 - [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
+- [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)
