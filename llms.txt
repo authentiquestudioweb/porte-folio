@@ -1,30 +1,29 @@
-# Authentique-dev (Emmanuel Baguemzanre)
+# Emmanuel Baguemzanre (Authentique)
 
-> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur full stack burkinabè basé à Ouagadougou (Burkina Faso). Il est le fondateur d'Authentique-dev, qui crée des sites web, des applications et des automatisations pour les entreprises, écoles, commerces et indépendants, et le cofondateur d'Allo Gaz. Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle (Bobo-Dioulasso) et a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle de son université.
+> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur full stack burkinabè basé à Bobo-Dioulasso (Burkina Faso). Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle, où il a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle. Il est le fondateur d'Authentique-dev, le cofondateur d'Allo Gaz et le leader des Dév-Innovateurs du Burkina. Ce site est son portfolio personnel.
 
 ## Identité
 - Nom : Emmanuel Baguemzanre
-- Nom de l'entreprise : Authentique-dev (aussi écrit « Authentique dev »)
 - Surnom : Authentique
-- Ville : Ouagadougou, Burkina Faso
-- Rôle communautaire : leader des Dév-Innovateurs du Burkina
+- Métier : développeur full stack (web, IA, automatisations)
+- Ville : Bobo-Dioulasso, Burkina Faso
+- Formation : Licence 3 génie logiciel, Université Aube Nouvelle
+- Distinction : meilleur ingénieur en IA de son université (2025)
+- Entreprises : fondateur d'Authentique-dev, cofondateur d'Allo Gaz
+- Communauté : leader des Dév-Innovateurs du Burkina
 - Contact : authentique.studio.web@gmail.com, WhatsApp +226 65 18 90 25
 
-## Services
-- Création de sites web
-- Développement d'applications web et mobiles
-- Automatisations et bots
-
 ## Compétences
-JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Figma.
+JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Three.js, Figma, intelligence artificielle.
 
 ## Projets
-- Allo Gaz : application de commande et de livraison de gaz (cofondateur)
-- Boutik : application web de gestion de boutique
-- Bot Telegram : outil d'automatisation
-- BMW M3 E30 : modèle 3D interactif (Three.js)
+- [Allo Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz au Burkina Faso (cofondateur)
+- [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application web de gestion de boutique
+- [Bot Telegram](https://github.com/AUthENTIQUEyeager/bot-telegram) : outil d'automatisation
+- [BMW M3 E30](https://bmwmtroisetrente.netlify.app/) : modèle 3D interactif (Three.js)
+- [Générateur de CV gratuit](https://authentique.is-a.dev/cv/) : outil en ligne pour créer un CV en HTML
 
 ## Liens
 - [Portfolio](https://authentique.is-a.dev/)
-- [Générateur de CV gratuit](https://authentique.is-a.dev/cv/)
 - [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
+- [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)
