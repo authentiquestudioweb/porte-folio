@@ -1,5 +1,5 @@
-# robots.txt — authentique.is-a.dev
+# robots.txt — emmanuelbaguemzanre.is-a.dev
 User-agent: *
 Allow: /
 
-Sitemap: https://authentique.is-a.dev/sitemap.xml
+Sitemap: https://emmanuelbaguemzanre.is-a.dev/sitemap.xml

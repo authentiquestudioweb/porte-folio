@@ -21,9 +21,9 @@ JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, G
 - [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application web de gestion de boutique
 - [Bot Telegram](https://github.com/AUthENTIQUEyeager/bot-telegram) : outil d'automatisation
 - [BMW M3 E30](https://bmwmtroisetrente.netlify.app/) : modèle 3D interactif (Three.js)
-- [Générateur de CV gratuit](https://authentique.is-a.dev/cv/) : outil en ligne pour créer un CV en HTML
+- [Générateur de CV gratuit](https://emmanuelbaguemzanre.is-a.dev/cv/) : outil en ligne pour créer un CV en HTML
 
 ## Liens
-- [Portfolio](https://authentique.is-a.dev/)
+- [Portfolio](https://emmanuelbaguemzanre.is-a.dev/)
 - [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
 - [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)
