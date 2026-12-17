@@ -9,7 +9,29 @@
           "value": "authentique.is-a.dev"
         }
       ],
-      "destination": "https://emmanuelbaguemzanre.is-a.dev/:path*",
+      "destination": "https://baguemzanre.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "emmanuelbaguemzanre.is-a.dev"
+        }
+      ],
+      "destination": "https://baguemzanre.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.baguemzanre.com"
+        }
+      ],
+      "destination": "https://baguemzanre.com/:path*",
       "permanent": true
     }
   ],

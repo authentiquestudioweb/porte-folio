@@ -19,5 +19,5 @@ export const CONFIG = {
   /* lien « retour » et signature discrète en bas des CV générés
      (mets "" pour retirer la signature) */
   portfolioUrl: "/",
-  creditUrl: "https://emmanuelbaguemzanre.is-a.dev/",
+  creditUrl: "https://baguemzanre.com/",
 };

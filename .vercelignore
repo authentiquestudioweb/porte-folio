@@ -1,3 +1,5 @@
 authentique.is-a.dev-audit
 .claude
 LISEZMOI.txt
+.env*
+.vercel
