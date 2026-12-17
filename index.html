@@ -197,6 +197,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* version statique (lue par Google et les IA, remplacée par le JS au chargement) */
 .ssr { max-width: 60rem; margin: 0 auto; padding: 4rem 1rem; font-family: "Space Grotesk", system-ui, sans-serif; line-height: 1.5; }
 .ssr h2 { font-size: 2rem; margin: 0 0 1rem; } .ssr h3 { font-size: 1.125rem; margin: 1.5rem 0 .25rem; } .ssr a { color: inherit; }
+/* « Qui est Emmanuel Baguemzanre ? » : texte statique, lisible par les moteurs sans JS */
+.who { position: relative; z-index: 20; display: grid; gap: 2rem; padding: 4.5rem 1.5rem; background: #f7fafb; color: #090a0b; font-family: "Space Grotesk", system-ui, sans-serif; }
+.who-eye { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.04em; color: #4b5563; }
+.who-h { margin-top: 0.75rem; font-family: "Oswald", Impact, sans-serif; font-weight: 700; text-transform: uppercase; line-height: 0.95; font-size: clamp(2.25rem, 4.6vw, 4.25rem); max-width: 12ch; }
+.who-rule { width: 1.5rem; height: 2px; margin-top: 1.5rem; background: #02d2e3; }
+.who-body { display: grid; gap: 1.1rem; max-width: 40rem; font-size: 1.0625rem; line-height: 1.6; }
+.who-body strong { font-weight: 700; }
+.who-cta { justify-self: start; margin-top: 0.75rem; display: inline-flex; align-items: center; gap: 1.25rem; min-height: 2.75rem; padding: 0 1.25rem; background: #090a0b; color: #02d2e3; font-size: 0.875rem; text-transform: uppercase; text-decoration: none; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); transition: background-color 250ms, color 250ms; }
+.who-cta:hover, .who-cta:focus-visible { background: #02d2e3; color: #090a0b; }
+@media (min-width: 900px) { .who { grid-template-columns: 1fr 1.4fr; gap: 4rem; padding: 7rem 2.2222vw; } }
 .disp { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; line-height: 0.95; }
 .up { text-transform: uppercase; }
 .rv { display: flex; flex-wrap: wrap; column-gap: 0.3em; }
@@ -849,6 +859,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </ul>
   <p>Emmanuel Baguemzanre · Authentique-dev · Bobo-Dioulasso, Burkina Faso. <a href="https://github.com/authentiquestudioweb/">GitHub</a> · <a href="cv/">CV gratuit</a></p>
 </section></div>
+<section class="who" id="qui" aria-labelledby="whoH">
+  <div class="who-head">
+    <p class="who-eye">à propos</p>
+    <h2 class="who-h" id="whoH">Qui est Emmanuel Baguemzanre&nbsp;?</h2>
+    <div class="who-rule" aria-hidden="true"></div>
+  </div>
+  <div class="who-body">
+    <p>Je m'appelle <strong>Emmanuel Baguemzanre</strong> et, sur le web, on me connaît sous le nom d'<strong>Authentique</strong>. Je suis développeur full stack, burkinabè, basé à Bobo-Dioulasso. J'écris du code depuis 2022 et j'étudie aujourd'hui en Licence 3 de génie logiciel à l'Université Aube Nouvelle, où j'ai reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle.</p>
+    <p>J'ai fondé <strong>Authentique-dev</strong>, mon studio de développement, et je suis cofondateur d'<strong>Allo Gaz</strong>, une application de commande et de livraison de gaz au Burkina Faso. Je conçois des sites web, des applications web et mobiles, des outils d'IA et des automatisations, avec JavaScript, TypeScript, React, Next.js, Node.js, Python et Flutter.</p>
+    <p>Je dirige aussi les <strong>Dév-Innovateurs du Burkina</strong>, une communauté où l'on apprend et où l'on construit ensemble. Tu cherches un développeur au Burkina Faso pour un projet, une mission en freelance ou une collaboration&nbsp;? Écris-moi.</p>
+    <a class="who-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20viens%20de%20voir%20ton%20portfolio.">Me contacter sur WhatsApp <span aria-hidden="true">→</span></a>
+  </div>
+</section>
 <div id="footerMount"><footer class="ssr" id="footer">
   <h2>Construisons ensemble</h2>
   <p>Un projet, une collaboration ou une opportunité ? Écris-moi :</p>
