@@ -53,7 +53,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "url": "https://baguemzanre.com/",
       "name": "Emmanuel Baguemzanre (Authentique), développeur full stack : portfolio",
       "inLanguage": "fr",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-17",
       "isPartOf": { "@id": "https://baguemzanre.com/#website" },
       "about": { "@id": "https://baguemzanre.com/#person" },
       "mainEntity": { "@id": "https://baguemzanre.com/#person" }
@@ -88,6 +88,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "description": "Studio de développement web et logiciel fondé par Emmanuel Baguemzanre au Burkina Faso.",
       "logo": "https://baguemzanre.com/favicon.png",
       "founder": { "@id": "https://baguemzanre.com/#person" },
+      "areaServed": { "@type": "Country", "name": "Burkina Faso" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services d'Authentique-dev",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Site vitrine", "description": "Site professionnel adapté au mobile et visible sur Google.", "areaServed": { "@type": "Country", "name": "Burkina Faso" } }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 100000, "priceCurrency": "XOF" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-commerce et Mobile Money", "description": "Boutique en ligne avec paiement Orange Money ou Moov Money.", "areaServed": { "@type": "Country", "name": "Burkina Faso" } }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 250000, "priceCurrency": "XOF" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Application web ou mobile", "description": "Logiciel sur mesure : stock, ventes, réservations, livraisons.", "areaServed": { "@type": "Country", "name": "Burkina Faso" } }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 400000, "priceCurrency": "XOF" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatisation et IA", "description": "Bots WhatsApp ou Telegram, outils d'IA et automatisations.", "areaServed": { "@type": "Country", "name": "Burkina Faso" } }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 50000, "priceCurrency": "XOF" } }
+        ]
+      },
       "sameAs": ["https://www.google.com/maps?cid=9442761080829310325", "https://github.com/authentiquestudioweb/"]
     },
     {
@@ -207,6 +218,26 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .who-cta { justify-self: start; margin-top: 0.75rem; display: inline-flex; align-items: center; gap: 1.25rem; min-height: 2.75rem; padding: 0 1.25rem; background: #090a0b; color: #02d2e3; font-size: 0.875rem; text-transform: uppercase; text-decoration: none; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); transition: background-color 250ms, color 250ms; }
 .who-cta:hover, .who-cta:focus-visible { background: #02d2e3; color: #090a0b; }
 @media (min-width: 900px) { .who { grid-template-columns: 1fr 1.4fr; gap: 4rem; padding: 7rem 2.2222vw; } }
+/* Services : texte statique, tarifs indicatifs */
+.svc { position: relative; z-index: 20; padding: 4.5rem 1.5rem; background: #090a0b; color: #fff; font-family: "Space Grotesk", system-ui, sans-serif; }
+.svc-eye { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.04em; color: #02d2e3; }
+.svc-h { margin-top: 0.75rem; font-family: "Oswald", Impact, sans-serif; font-weight: 700; text-transform: uppercase; line-height: 0.95; font-size: clamp(2.25rem, 4.6vw, 4.25rem); max-width: 14ch; }
+.svc-rule { width: 1.5rem; height: 2px; margin-top: 1.5rem; background: #02d2e3; }
+.svc-intro { margin-top: 1.5rem; max-width: 40rem; font-size: 1.0625rem; line-height: 1.6; color: #dfe5e9; }
+.svc-grid { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.svc-card { --c: 14px; position: relative; display: flex; flex-direction: column; gap: 1rem; padding: 1.5rem; background: #0e0f14; box-shadow: inset 0 0 0 1px #23262e; clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%); }
+.svc-num { margin: 0; font-size: 0.8125rem; color: #02d2e3; }
+.svc-title { margin: 0; font-family: "Oswald", Impact, sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1; font-size: 1.75rem; }
+.svc-text { margin: 0; flex: 1; font-size: 0.9688rem; line-height: 1.55; color: #dfe5e9; }
+.svc-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding-top: 1rem; border-top: 1px solid #23262e; }
+.svc-meta dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: #8b939e; }
+.svc-meta dd { margin: 0.25rem 0 0; font-family: "Oswald", Impact, sans-serif; font-weight: 700; font-size: 1.25rem; text-transform: uppercase; }
+.svc-meta div:first-child dd { color: #02d2e3; }
+.svc-cta { align-self: start; display: inline-flex; align-items: center; gap: 1.25rem; min-height: 2.75rem; padding: 0 1.25rem; background: #02d2e3; color: #090a0b; font-size: 0.875rem; text-transform: uppercase; text-decoration: none; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); transition: background-color 250ms; }
+.svc-cta:hover, .svc-cta:focus-visible { background: #fff; }
+@media (min-width: 700px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) { .svc { padding: 7rem 2.2222vw; } }
+@media (min-width: 1200px) { .svc-grid { grid-template-columns: repeat(4, 1fr); } }
 .disp { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; line-height: 0.95; }
 .up { text-transform: uppercase; }
 .rv { display: flex; flex-wrap: wrap; column-gap: 0.3em; }
@@ -710,7 +741,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="mast-logo" href="/" aria-label="Authentique-dev"><img data-asset="hero/ui/grido1-logo.webp" width="424" height="97" alt="Authentique-dev" crossorigin="anonymous"></a>
             <nav class="mast-nav" aria-label="Primary"><ul>
               <li><a class="mast-link" href="#main">Accueil</a></li><li><a class="mast-link" href="#season">Parcours</a></li>
-              <li><a class="mast-link" href="#timeline">Histoire</a></li><li><a class="mast-link" href="#paddock">Projets</a></li>
+              <li><a class="mast-link" href="#timeline">Histoire</a></li><li><a class="mast-link" href="#paddock">Projets</a></li><li><a class="mast-link" href="#services">Services</a></li>
               <li><a class="mast-link" href="cv/">CV gratuit</a></li><li><a class="mast-link" href="#footer">Contact</a></li></ul></nav>
             <a class="mast-link mast-garage" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20viens%20de%20voir%20ton%20portfolio." rel="noopener"><span aria-hidden="true">[ </span>Me contacter<span aria-hidden="true"> → ]</span></a>
             <button class="burger" id="burger" type="button" aria-label="Open menu" aria-haspopup="dialog"><i></i><i></i></button>
@@ -871,6 +902,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Je dirige aussi les <strong>Dév-Innovateurs du Burkina</strong>, une communauté où l'on apprend et où l'on construit ensemble. Tu cherches un développeur au Burkina Faso pour un projet, une mission en freelance ou une collaboration&nbsp;? Écris-moi.</p>
     <a class="who-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20viens%20de%20voir%20ton%20portfolio.">Me contacter sur WhatsApp <span aria-hidden="true">→</span></a>
   </div>
+</section>
+<section class="svc" id="services" aria-labelledby="svcH">
+  <div class="svc-head">
+    <p class="svc-eye">services</p>
+    <h2 class="svc-h" id="svcH">Ce que je peux créer pour toi</h2>
+    <div class="svc-rule" aria-hidden="true"></div>
+    <p class="svc-intro">Sites web, applications et automatisations pour les entreprises, commerces, écoles et associations du Burkina Faso, à Bobo-Dioulasso, à Ouagadougou ou à distance. Les prix sont indicatifs : chaque projet reçoit un devis gratuit et détaillé.</p>
+  </div>
+  <ul class="svc-grid">
+    <li class="svc-card">
+      <p class="svc-num">01</p>
+      <h3 class="svc-title">Site vitrine</h3>
+      <p class="svc-text">Un site professionnel pour présenter ton activité, rassurer tes clients et être trouvé sur Google. Rapide, adapté au mobile, avec WhatsApp et formulaire de contact.</p>
+      <dl class="svc-meta"><div><dt>À partir de</dt><dd>100&nbsp;000&nbsp;FCFA</dd></div><div><dt>Délai</dt><dd>1 à 2 semaines</dd></div></dl>
+      <a class="svc-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20voudrais%20un%20devis%20pour%20un%20site%20vitrine.">Devis gratuit <span aria-hidden="true">→</span></a>
+    </li>
+    <li class="svc-card">
+      <p class="svc-num">02</p>
+      <h3 class="svc-title">E-commerce et Mobile Money</h3>
+      <p class="svc-text">Une boutique en ligne pour vendre tes produits, avec paiement par Orange Money ou Moov Money, gestion des commandes et suivi des livraisons.</p>
+      <dl class="svc-meta"><div><dt>À partir de</dt><dd>250&nbsp;000&nbsp;FCFA</dd></div><div><dt>Délai</dt><dd>3 à 4 semaines</dd></div></dl>
+      <a class="svc-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20voudrais%20un%20devis%20pour%20une%20boutique%20en%20ligne.">Devis gratuit <span aria-hidden="true">→</span></a>
+    </li>
+    <li class="svc-card">
+      <p class="svc-num">03</p>
+      <h3 class="svc-title">Application web ou mobile</h3>
+      <p class="svc-text">Un logiciel sur mesure pour gérer ton activité : stock, ventes, réservations, livraisons ou suivi de clients, comme Allo Gaz ou Boutik.</p>
+      <dl class="svc-meta"><div><dt>À partir de</dt><dd>400&nbsp;000&nbsp;FCFA</dd></div><div><dt>Délai</dt><dd>4 à 8 semaines</dd></div></dl>
+      <a class="svc-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20voudrais%20un%20devis%20pour%20une%20application.">Devis gratuit <span aria-hidden="true">→</span></a>
+    </li>
+    <li class="svc-card">
+      <p class="svc-num">04</p>
+      <h3 class="svc-title">Automatisation et IA</h3>
+      <p class="svc-text">Des bots WhatsApp ou Telegram, des outils d'intelligence artificielle et des tâches répétitives automatisées, pour gagner du temps chaque jour.</p>
+      <dl class="svc-meta"><div><dt>À partir de</dt><dd>50&nbsp;000&nbsp;FCFA</dd></div><div><dt>Délai</dt><dd>3 à 7 jours</dd></div></dl>
+      <a class="svc-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20voudrais%20un%20devis%20pour%20une%20automatisation.">Devis gratuit <span aria-hidden="true">→</span></a>
+    </li>
+  </ul>
 </section>
 <div id="footerMount"><footer class="ssr" id="footer">
   <h2>Construisons ensemble</h2>
@@ -1351,7 +1420,7 @@ function initStack() {
 function initMenu() {
   const burger = document.getElementById("burger");
   if (!burger) return;
-  const LINKS = [["Accueil", "#main"], ["Parcours", "#season"], ["Histoire", "#timeline"], ["Projets", "#paddock"], ["CV gratuit", "cv/"], ["Contact", "#footer"], ["WhatsApp", "https://wa.me/22665189025"]];
+  const LINKS = [["Accueil", "#main"], ["Parcours", "#season"], ["Histoire", "#timeline"], ["Projets", "#paddock"], ["Services", "#services"], ["CV gratuit", "cv/"], ["Contact", "#footer"], ["WhatsApp", "https://wa.me/22665189025"]];
   let sheet = null;
   let spring = null;
   let lastFocus = null;

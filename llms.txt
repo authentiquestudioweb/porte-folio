@@ -16,6 +16,13 @@
 ## Compétences
 JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Three.js, Figma, intelligence artificielle.
 
+## Services (tarifs indicatifs, devis gratuit)
+- Site vitrine : à partir de 100 000 FCFA, 1 à 2 semaines
+- E-commerce avec paiement Mobile Money (Orange Money, Moov Money) : à partir de 250 000 FCFA, 3 à 4 semaines
+- Application web ou mobile sur mesure : à partir de 400 000 FCFA, 4 à 8 semaines
+- Automatisation et IA (bots WhatsApp ou Telegram, outils d'IA) : à partir de 50 000 FCFA, 3 à 7 jours
+- Devis : WhatsApp +226 65 18 90 25, détails sur https://baguemzanre.com/#services
+
 ## Projets
 - [Allo Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz au Burkina Faso (cofondateur)
 - [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application web de gestion de boutique
