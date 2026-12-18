@@ -69,7 +69,7 @@
       </li>
     </ol>
 
-    <form class="verify" id="verifyForm" data-clarity-mask="true" novalidate>
+    <form class="verify" id="verifyForm" novalidate>
       <label for="login">Ton pseudo GitHub</label>
       <div class="row">
         <input id="login" name="login" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="ex. octocat" maxlength="39">
@@ -86,7 +86,7 @@
     <div class="banner" id="devBanner" hidden>Mode test local : le générateur est ouvert sans vérification.</div>
 
     <div class="grid">
-      <form class="form" id="cvForm" data-clarity-mask="true" autocomplete="off" novalidate>
+      <form class="form" id="cvForm" autocomplete="off" novalidate>
         <fieldset>
           <legend>Modèle</legend>
           <div class="tpls" id="tpls"></div>
@@ -157,7 +157,7 @@
             <button class="btn small" type="button" id="dlBtn">Télécharger le CV (.html)</button>
           </div>
         </div>
-        <iframe id="frame" data-clarity-mask="true" title="Aperçu du CV" sandbox="allow-same-origin allow-modals"></iframe>
+        <iframe id="frame" title="Aperçu du CV" sandbox="allow-same-origin allow-modals"></iframe>
       </aside>
     </div>
 
@@ -176,6 +176,5 @@
 
 <footer class="foot">© <span id="year"></span> Authentique — fait au Burkina Faso</footer>
 <script type="module" src="/cv/app.js"></script>
-<script src="/consent.js" defer></script>
 </body>
 </html>

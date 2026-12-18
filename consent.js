@@ -1,4 +1,5 @@
-/* Microsoft Clarity : chargé uniquement si le visiteur accepte. */
+/* Microsoft Clarity : chargé uniquement si le visiteur accepte.
+   Ne pas inclure sur /cv/ : Clarity y enverrait le contenu du CV (srcdoc de l'aperçu), même masqué. */
 (function () {
   var CLARITY_ID = "zv1pbxxjwx";
   var KEY = "mesure-audience";
