@@ -22,6 +22,7 @@ JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, G
 - Application web ou mobile sur mesure : à partir de 400 000 FCFA, 4 à 8 semaines
 - Automatisation et IA (bots WhatsApp ou Telegram, outils d'IA) : à partir de 50 000 FCFA, 3 à 7 jours
 - Devis : WhatsApp +226 65 18 90 25, détails sur https://baguemzanre.com/#services
+- Page dédiée : [Développeur web à Bobo-Dioulasso, Burkina Faso](https://baguemzanre.com/developpeur-web-bobo-dioulasso/). Clients à Bobo-Dioulasso, Ouagadougou et dans tout le Burkina Faso, en personne ou à distance.
 
 ## Projets
 - [Allo Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz au Burkina Faso (cofondateur)
@@ -32,5 +33,6 @@ JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, G
 
 ## Liens
 - [Portfolio](https://baguemzanre.com/)
+- [Développeur web à Bobo-Dioulasso](https://baguemzanre.com/developpeur-web-bobo-dioulasso/)
 - [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
 - [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)
