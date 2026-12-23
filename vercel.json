@@ -43,6 +43,11 @@
       "source": "/developpeur-web-bobo-dioulasso/",
       "destination": "/developpeur-bobo-dioulasso/",
       "permanent": true
+    },
+    {
+      "source": "/assets/about/emmanuel-baguemzanre.jpg",
+      "destination": "/assets/about/emmanuel-baguemzanre-developpeur.jpg",
+      "permanent": true
     }
   ],
   "headers": [

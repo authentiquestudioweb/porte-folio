@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://baguemzanre.com/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://baguemzanre.com/assets/about/emmanuel-baguemzanre-developpeur.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://baguemzanre.com/cv/</loc>
@@ -11,9 +14,15 @@
   <url>
     <loc>https://baguemzanre.com/developpeur-bobo-dioulasso/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://baguemzanre.com/assets/about/emmanuel-baguemzanre-developpeur.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://baguemzanre.com/prix-cereales-burkina-faso/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://baguemzanre.com/prix-cereales-burkina-faso/apercu.png</image:loc>
+    </image:image>
   </url>
 </urlset>

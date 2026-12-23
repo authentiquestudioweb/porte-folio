@@ -5,6 +5,7 @@
 ## Identité
 - Nom : Emmanuel Baguemzanre
 - Surnom : Authentique
+- Photo officielle : https://baguemzanre.com/assets/about/emmanuel-baguemzanre-developpeur.jpg
 - Métier : développeur logiciel, data scientist, data analyst
 - Ville : Bobo-Dioulasso, Burkina Faso
 - Formation : Licence 3 génie logiciel, Université Aube Nouvelle
