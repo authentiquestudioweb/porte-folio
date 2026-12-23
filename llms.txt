@@ -18,6 +18,7 @@ Développement logiciel, data science, analyse de données, intelligence artific
 
 ## Projets
 - [Allo Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz au Burkina Faso (cofondateur)
+- [Prix des céréales au Burkina Faso, 2015-2026](https://baguemzanre.com/prix-cereales-burkina-faso/) : analyse de données d'Emmanuel Baguemzanre, 24 482 relevés du PAM sur 64 marchés (Python, pandas)
 - [Quincaillerie Pro](https://sell-wey.vercel.app/) : logiciel de gestion commerciale (stock multi-dépôts, ventes, achats, comptabilité)
 - [Norio](https://ecole-primaire-ten.vercel.app/) : plateforme de gestion scolaire
 - [Coach IA](https://coatch-sport.vercel.app/) : comptage de squats et de pompes par vision par ordinateur
