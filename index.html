@@ -143,8 +143,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "Flutter"
       ],
       "sameAs": [
+        "https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/",
         "https://github.com/authentiquestudioweb/",
-        "https://github.com/AUthENTIQUEyeager"
+        "https://github.com/AUthENTIQUEyeager",
+        "https://www.upwork.com/freelancers/~0146112ec49240bc82",
+        "https://www.freelancer.com/u/authentiques"
       ]
     },
     {
@@ -284,6 +287,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .who-body strong { font-weight: 700; }
 .who-cta { justify-self: start; margin-top: 0.75rem; display: inline-flex; align-items: center; gap: 1.25rem; min-height: 2.75rem; padding: 0 1.25rem; background: #090a0b; color: #02d2e3; font-size: 0.875rem; text-transform: uppercase; text-decoration: none; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); transition: background-color 250ms, color 250ms; }
 .who-cta:hover, .who-cta:focus-visible { background: #02d2e3; color: #090a0b; }
+.who-links { margin-top: 0.5rem; }
+.who-links ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
+.who-links a { display: inline-block; padding: 0.6rem 0; color: #090a0b; font-weight: 700; text-decoration: underline; text-decoration-color: #02d2e3; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.who-links a:hover, .who-links a:focus-visible { background: #02d2e3; }
 @media (min-width: 900px) { .who { grid-template-columns: 1fr 1.4fr; gap: 4rem; padding: 7rem 2.2222vw; } }
 /* Expertise : texte statique */
 .svc { position: relative; z-index: 20; padding: 4.5rem 1.5rem; background: #090a0b; color: #fff; font-family: "Space Grotesk", system-ui, sans-serif; }
@@ -643,7 +650,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .foot-copy { left: var(--foot-gutter, 2.2222cqw); width: max(max(15.2778cqw, var(--type-min, 0px)), var(--foot-copy-min, 0px)); font-size: max(0.9722cqw, var(--type-min, 0px)); text-transform: uppercase; line-height: 1.1; color: var(--foreground-on-dark-faint); }
 .foot-cta { left: var(--cta-left, 40.4861cqw); translate: var(--cta-shift, 0) 0; bottom: max(2.2222cqw, var(--foot-bottom-min, 0px)); }
 .foot-cta .btn { width: var(--cta-w, calc(var(--cta-h, 3.4722cqw) * 5.5)); }
-.foot-soc { right: var(--social-right, var(--foot-gutter, 2.2222cqw)); width: max(max(14.3056cqw, var(--type-min, 0px)), var(--social-min-w, 0px)); font-size: max(0.9722cqw, var(--type-min, 0px)); text-transform: uppercase; display: flex; justify-content: space-between; color: #fff; line-height: 1; }
+.foot-soc { right: var(--social-right, var(--foot-gutter, 2.2222cqw)); width: auto; gap: max(1.6667cqw, 1rem); font-size: max(0.9722cqw, var(--type-min, 0px)); text-transform: uppercase; display: flex; justify-content: space-between; color: #fff; line-height: 1; }
+@media (min-width: 640px) and (max-width: 1023px) { .foot-soc { bottom: calc(max(2.2222cqw, var(--foot-bottom-min, 0px)) + var(--cta-h, 3.4722cqw) + 1.75rem); } }
 
 /* tablet */
 @media (min-width: 640px) and (max-width: 1023px) {
@@ -671,7 +679,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .foot-nav a { width: 100%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgb(255 255 255 / 0.15); padding-bottom: 0.5rem; height: auto; }
   .foot-nav a::after { content: ""; width: 14px; height: 11px; background: var(--accent); -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'><path d='M0 5.5H13M8 0.5L13 5.5L8 10.5' fill='none' stroke='black'/></svg>") center / contain no-repeat; mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'><path d='M0 5.5H13M8 0.5L13 5.5L8 10.5' fill='none' stroke='black'/></svg>") center / contain no-repeat; }
   .foot-cta { bottom: var(--cta-bottom, 73px); }
-  .foot-soc { bottom: var(--social-bottom, 151px); left: var(--social-left, auto); gap: 2rem; justify-content: flex-start; }
+  .foot-soc { bottom: var(--social-bottom, 151px); left: var(--social-left, auto); gap: 1.75rem 1.75rem; flex-wrap: wrap; max-width: calc(100cqw - 2 * var(--foot-gutter, 24px)); justify-content: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { .cta .flood, .btn .flood { transition: none; } .tl-row, .tl-fill { transition: none; } }
 
@@ -849,7 +857,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <span class="cta-label">me contacter</span>
               <svg class="cta-arrow" viewBox="0 0 13.7071 10.7071" aria-hidden="true"><path d="M0 5.35355H13M8 10.3536L13 5.35355L8 0.353553"/></svg>
             </a></div>
-            <div class="socials"><a href="https://github.com/authentiquestudioweb/" rel="noopener">github</a><a href="https://wa.me/22665189025" rel="noopener">whatsapp</a><a href="mailto:authentique.studio.web@gmail.com">mail</a></div>
+            <div class="socials"><a href="https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/" rel="me noopener">linkedin</a><a href="https://github.com/authentiquestudioweb/" rel="me noopener">github</a><a href="https://wa.me/22665189025" rel="noopener">whatsapp</a><a href="mailto:authentique.studio.web@gmail.com">mail</a></div>
           </div>
         </div>
       </section>
@@ -968,6 +976,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>J'ai fondé <strong>Authentique-dev</strong>, mon studio de développement, et je suis cofondateur d'<strong>Allo Gaz</strong>, une application de commande et de livraison de gaz au Burkina Faso. Je conçois des logiciels de gestion, des applications web et mobiles, des outils d'IA et d'analyse de données, avec JavaScript, TypeScript, React, Next.js, Node.js, Python et Flutter.</p>
     <p>Je dirige aussi les <strong>Dév-Innovateurs du Burkina</strong>, une communauté où l'on apprend et où l'on construit ensemble. Une opportunité, une mission ou une collaboration&nbsp;? Écris-moi.</p>
     <a class="who-cta" href="https://wa.me/22665189025?text=Bonjour%20Emmanuel%2C%20je%20viens%20de%20voir%20ton%20portfolio.">Me contacter sur WhatsApp <span aria-hidden="true">→</span></a>
+    <div class="who-links">
+      <p>Mes profils en ligne&nbsp;:</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/" target="_blank" rel="me noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/authentiquestudioweb/" target="_blank" rel="me noopener">GitHub</a></li>
+        <li><a href="https://www.upwork.com/freelancers/~0146112ec49240bc82" target="_blank" rel="me noopener">Upwork</a></li>
+        <li><a href="https://www.freelancer.com/u/authentiques" target="_blank" rel="me noopener">Freelancer.com</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 <section class="svc" id="expertise" aria-labelledby="svcH">
@@ -1014,7 +1031,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <ul>
     <li><a href="https://wa.me/22665189025">WhatsApp : +226 65 18 90 25</a></li>
     <li><a href="mailto:authentique.studio.web@gmail.com">E-mail : authentique.studio.web@gmail.com</a></li>
-    <li><a href="https://github.com/authentiquestudioweb/">GitHub : authentiquestudioweb</a></li>
+    <li><a href="https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/" rel="me">LinkedIn : Emmanuel Baguemzanré</a></li>
+    <li><a href="https://github.com/authentiquestudioweb/" rel="me">GitHub : authentiquestudioweb</a></li>
+    <li><a href="https://www.upwork.com/freelancers/~0146112ec49240bc82" rel="me">Upwork</a></li>
+    <li><a href="https://www.freelancer.com/u/authentiques" rel="me">Freelancer.com</a></li>
   </ul>
   <p>© 2026 Emmanuel Baguemzanre · Authentique-dev</p>
 </footer></div>
@@ -3804,7 +3824,7 @@ function buildFooter() {
     <nav class="foot-nav" aria-label="Footer">${nav}</nav>
     <p class="foot-row foot-copy" data-rise="0.75rem" data-d="640" data-gate="view" data-mode="forward" data-cfg="REVEAL">© 2026 Emmanuel Baguemzanre · Authentique-dev</p>
     <div class="foot-row foot-cta" data-rise="0.75rem" data-d="720" data-gate="view" data-mode="forward" data-cfg="REVEAL">${buttonHtml({ href: "https://wa.me/22665189025", label: "whatsapp", solid: true, ratioW: 5.5 })}</div>
-    <div class="foot-row foot-soc" data-rise="0.75rem" data-d="800" data-gate="view" data-mode="forward" data-cfg="REVEAL"><a href="https://github.com/authentiquestudioweb/" rel="noopener">github</a><a href="https://wa.me/22665189025" rel="noopener">whatsapp</a><a href="mailto:authentique.studio.web@gmail.com">mail</a></div>
+    <div class="foot-row foot-soc" data-rise="0.75rem" data-d="800" data-gate="view" data-mode="forward" data-cfg="REVEAL"><a href="https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/" rel="me noopener">linkedin</a><a href="https://github.com/authentiquestudioweb/" rel="me noopener">github</a><a href="https://www.upwork.com/freelancers/~0146112ec49240bc82" rel="me noopener">upwork</a><a href="https://www.freelancer.com/u/authentiques" rel="me noopener">freelancer</a><a href="mailto:authentique.studio.web@gmail.com">mail</a></div>
   </footer>`;
   const section = $("#footer", mount);
   createContour($("#footContour", mount), "--footer-contour");
