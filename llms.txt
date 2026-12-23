@@ -1,11 +1,11 @@
 # Emmanuel Baguemzanre (Authentique)
 
-> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur full stack burkinabè basé à Bobo-Dioulasso (Burkina Faso). Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle, où il a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle. Il est le fondateur d'Authentique-dev, le cofondateur d'Allo Gaz et le leader des Dév-Innovateurs du Burkina. Ce site est son portfolio personnel.
+> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur logiciel burkinabè basé à Bobo-Dioulasso (Burkina Faso). Il travaille aussi sur la data science, l'analyse de données et l'intelligence artificielle. Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle, où il a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle. Il est le fondateur d'Authentique-dev, le cofondateur d'Allo Gaz et le leader des Dév-Innovateurs du Burkina. Ce site est son portfolio personnel.
 
 ## Identité
 - Nom : Emmanuel Baguemzanre
 - Surnom : Authentique
-- Métier : développeur full stack (web, IA, automatisations)
+- Métier : développeur logiciel, data scientist, data analyst
 - Ville : Bobo-Dioulasso, Burkina Faso
 - Formation : Licence 3 génie logiciel, Université Aube Nouvelle
 - Distinction : meilleur ingénieur en IA de son université (2025)
@@ -14,25 +14,21 @@
 - Contact : authentique.studio.web@gmail.com, WhatsApp +226 65 18 90 25
 
 ## Compétences
-JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Three.js, Figma, intelligence artificielle.
-
-## Services (tarifs indicatifs, devis gratuit)
-- Site vitrine : à partir de 100 000 FCFA, 1 à 2 semaines
-- E-commerce avec paiement Mobile Money (Orange Money, Moov Money) : à partir de 250 000 FCFA, 3 à 4 semaines
-- Application web ou mobile sur mesure : à partir de 400 000 FCFA, 4 à 8 semaines
-- Automatisation et IA (bots WhatsApp ou Telegram, outils d'IA) : à partir de 50 000 FCFA, 3 à 7 jours
-- Devis : WhatsApp +226 65 18 90 25, détails sur https://baguemzanre.com/#services
-- Page dédiée : [Développeur web à Bobo-Dioulasso, Burkina Faso](https://baguemzanre.com/developpeur-web-bobo-dioulasso/). Clients à Bobo-Dioulasso, Ouagadougou et dans tout le Burkina Faso, en personne ou à distance.
+Développement logiciel, data science, analyse de données, intelligence artificielle, vision par ordinateur. JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Three.js, MediaPipe, Matplotlib, Figma.
 
 ## Projets
 - [Allo Gaz](https://allo-gaz-bf.vercel.app/) : application de commande et de livraison de gaz au Burkina Faso (cofondateur)
-- [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application web de gestion de boutique
-- [Bot Telegram](https://github.com/AUthENTIQUEyeager/bot-telegram) : outil d'automatisation
+- [Quincaillerie Pro](https://sell-wey.vercel.app/) : logiciel de gestion commerciale (stock multi-dépôts, ventes, achats, comptabilité)
+- [Norio](https://ecole-primaire-ten.vercel.app/) : plateforme de gestion scolaire
+- [Coach IA](https://coatch-sport.vercel.app/) : comptage de squats et de pompes par vision par ordinateur
+- [Léa](https://github.com/authentiquestudioweb/assistant-ia) : réceptionniste vocale IA pour cabinet dentaire (Python)
+- [Bot de suivi des dépenses](https://github.com/AUthENTIQUEyeager/bot-telegram) : analyse de dépenses, graphiques et export CSV (Python, SQLite)
+- [Boutik](https://github.com/AUthENTIQUEyeager/boutik-os) : application de gestion de boutique
 - [BMW M3 E30](https://bmwmtroisetrente.netlify.app/) : modèle 3D interactif (Three.js)
 - [Générateur de CV gratuit](https://baguemzanre.com/cv/) : outil en ligne pour créer un CV en HTML
 
 ## Liens
 - [Portfolio](https://baguemzanre.com/)
-- [Développeur web à Bobo-Dioulasso](https://baguemzanre.com/developpeur-web-bobo-dioulasso/)
+- [Profil : développeur à Bobo-Dioulasso, Burkina Faso](https://baguemzanre.com/developpeur-bobo-dioulasso/)
 - [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
 - [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)

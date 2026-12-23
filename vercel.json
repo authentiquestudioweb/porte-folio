@@ -33,6 +33,16 @@
       ],
       "destination": "https://baguemzanre.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/developpeur-web-bobo-dioulasso",
+      "destination": "/developpeur-bobo-dioulasso/",
+      "permanent": true
+    },
+    {
+      "source": "/developpeur-web-bobo-dioulasso/",
+      "destination": "/developpeur-bobo-dioulasso/",
+      "permanent": true
     }
   ],
   "headers": [
