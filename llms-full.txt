@@ -1,0 +1,129 @@
+# Emmanuel Baguemzanre (Authentique)
+
+> Emmanuel Baguemzanre, connu sous le nom « Authentique », est un développeur logiciel burkinabè basé à Bobo-Dioulasso (Burkina Faso). Il travaille aussi sur la data science, l'analyse de données et l'intelligence artificielle. Il étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle, où il a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle. Il est le fondateur d'Authentique-dev, le cofondateur d'Allo Gaz et le leader des Dév-Innovateurs du Burkina. Ce site est son portfolio personnel.
+
+## Identité
+- Nom : Emmanuel Baguemzanre
+- Autres écritures du nom : Baguemzanre Emmanuel, Emmanuel Baguemzanré, Baguemzanré Emmanuel
+- Nom en ligne : Authentique (studio : Authentique-dev)
+- Photo officielle : https://baguemzanre.com/assets/about/emmanuel-baguemzanre-developpeur.jpg
+- Métier : développeur logiciel, data scientist, data analyst
+- Ville : Bobo-Dioulasso, région du Guiriko (ex-Hauts-Bassins), Burkina Faso
+- Formation : Licence 3 génie logiciel, Université Aube Nouvelle
+- Distinction : meilleur ingénieur en IA de son université (2025)
+- Entreprises : fondateur d'Authentique-dev, cofondateur d'Allo Gaz
+- Communauté : leader des Dév-Innovateurs du Burkina
+- Contact : authentique.studio.web@gmail.com, WhatsApp +226 65 18 90 25
+
+## Compétences
+Développement logiciel, data science, analyse de données, intelligence artificielle, vision par ordinateur. JavaScript, TypeScript, React, Next.js, Node.js, Python, Flutter, SQL, Docker, Git, Tailwind CSS, Three.js, MediaPipe, Matplotlib, Figma.
+
+## Parcours
+- 2022 : premières lignes de code.
+- 2024 : études de génie logiciel à l'Université Aube Nouvelle, à Bobo-Dioulasso. Aujourd'hui en Licence 3.
+- 2025 : prix du meilleur ingénieur en intelligence artificielle de l'Université Aube Nouvelle. Leader des Dév-Innovateurs du Burkina, une communauté de développeurs.
+- 2026 : fondation d'Authentique-dev et cofondation d'Allo Gaz.
+
+## Projets
+
+### Allo Gaz
+- Rôle : cofondateur
+- Description : application de commande et de livraison de gaz au Burkina Faso
+- Technologie : JavaScript
+- Site : https://allo-gaz-bf.vercel.app/
+
+### Quincaillerie Pro
+- Rôle : développeur
+- Description : logiciel de gestion commerciale (catalogue, stock multi-dépôts, ventes, achats, comptabilité et équipe)
+- Technologies : React, TypeScript, Node.js, Prisma
+- Site : https://sell-wey.vercel.app/
+- Code : https://github.com/AUthENTIQUEyeager/quincaillerie-pro
+
+### Norio
+- Rôle : développeur
+- Description : plateforme de gestion scolaire pour les écoles primaires
+- Technologie : TypeScript
+- Site : https://ecole-primaire-ten.vercel.app/
+- Code : https://github.com/AUthENTIQUEyeager/ecole-primaire
+
+### Coach IA
+- Rôle : développeur
+- Description : la caméra suit les mouvements, compte les squats et les pompes, et encourage à la voix
+- Technologies : vision par ordinateur, MediaPipe
+- Site : https://coatch-sport.vercel.app/
+- Code : https://github.com/authentiquestudioweb/coatch-sport
+
+### Léa, réceptionniste IA
+- Rôle : développeur
+- Description : agent vocal pour cabinet dentaire, qui écoute le patient, repère les urgences et réserve le rendez-vous
+- Technologies : Python, LLM, Whisper, Docker
+- Code : https://github.com/authentiquestudioweb/assistant-ia
+
+### Bot de suivi des dépenses
+- Rôle : développeur
+- Description : bot Telegram qui enregistre les dépenses, les totalise par catégorie, trace les graphiques et exporte en CSV
+- Technologies : Python, SQLite, Matplotlib
+- Code : https://github.com/AUthENTIQUEyeager/bot-telegram
+
+### Boutik
+- Rôle : développeur
+- Description : application de gestion de boutique
+- Code : https://github.com/AUthENTIQUEyeager/boutik-os
+
+### BMW M3 E30
+- Rôle : développeur
+- Description : modèle 3D interactif
+- Technologie : Three.js
+- Site : https://bmwmtroisetrente.netlify.app/
+
+### Générateur de CV gratuit
+- Rôle : développeur
+- Description : outil en ligne pour créer un CV en HTML
+- Site : https://baguemzanre.com/cv/
+
+## Publication : prix des céréales au Burkina Faso, 2015-2026
+- Auteur : Emmanuel Baguemzanre
+- Publiée le 23 décembre 2026 : https://baguemzanre.com/prix-cereales-burkina-faso/
+- Données : 24 482 relevés de prix du Programme alimentaire mondial, sur 64 marchés, sous licence CC BY-IGO. Données mensuelles : https://baguemzanre.com/prix-cereales-burkina-faso/prix-mensuels.csv
+- Outils : Python, pandas
+
+Résultats :
+- Les prix ont presque doublé entre 2019 et 2022 : +93 % pour le maïs, +97 % pour le sorgho, +100 % pour le mil.
+- De 2025 à 2026, ils ont baissé : −29 % pour le maïs, −23 % pour le sorgho, −22 % pour le mil. Ils restent plus élevés qu'en 2019 : +29 %, +48 % et +57 %.
+- Au marché de Nieneta, à Bobo-Dioulasso, le kilo coûtait en octobre 2026 : maïs 188 FCFA, sorgho 309 FCFA, mil 336 FCFA.
+- Entre août et octobre 2026, le maïs a pris 9 %, le sorgho 13 % et le mil 17 %, la plus forte hausse depuis 2015 pour cette période.
+
+Méthode : prix de détail au kilo, mêmes marchés et mêmes mois comparés d'une année à l'autre (janvier à octobre), évolution du marché médian. Les montants ne sont pas corrigés de l'inflation.
+
+## Questions fréquentes
+
+### Qui est Emmanuel Baguemzanre (Baguemzanre Emmanuel) ?
+Emmanuel Baguemzanre, alias Authentique, est un développeur logiciel burkinabè basé à Bobo-Dioulasso. Il code depuis 2022, étudie en Licence 3 de génie logiciel à l'Université Aube Nouvelle et a reçu en 2025 le prix du meilleur ingénieur en intelligence artificielle de son université.
+
+### Quels logiciels et projets IA Emmanuel Baguemzanre a-t-il créés ?
+Quincaillerie Pro (gestion commerciale), Norio (gestion scolaire), Boutik+ (gestion de boutique), Allo Gaz (livraison de gaz, dont il est cofondateur), Coach IA (comptage de squats et de pompes par caméra) et Léa (réceptionniste vocale pour cabinet dentaire).
+
+### Fait-il de la data science et de l'analyse de données ?
+Oui. Il a publié une analyse de 24 482 relevés de prix des céréales sur 64 marchés du Burkina Faso, de 2015 à 2026. Il travaille avec Python, pandas et SQL. Son bot Telegram enregistre des dépenses, les totalise par catégorie, trace les graphiques et exporte les données en CSV. Côté IA, il utilise la vision par ordinateur, la reconnaissance vocale et les modèles de langage.
+
+### Quels langages et outils utilise-t-il ?
+JavaScript, TypeScript, Python, SQL, React, Next.js, Node.js, Flutter, Docker et Git.
+
+### Comment contacter Emmanuel Baguemzanre, développeur à Bobo-Dioulasso ?
+Par WhatsApp au +226 65 18 90 25, par e-mail à authentique.studio.web@gmail.com ou par message sur LinkedIn.
+
+### Est-il disponible en freelance ?
+Oui, à distance ou à Bobo-Dioulasso. Ses profils freelance sont sur Upwork et Freelancer.com.
+
+### Quels sont ses profils officiels en ligne ?
+Son site baguemzanre.com, LinkedIn, Upwork, Freelancer.com et deux comptes GitHub : authentiquestudioweb et AUthENTIQUEyeager.
+
+## Liens
+- [Portfolio](https://baguemzanre.com/)
+- [Version courte de ce fichier](https://baguemzanre.com/llms.txt)
+- [Profil : développeur à Bobo-Dioulasso, Burkina Faso](https://baguemzanre.com/developpeur-bobo-dioulasso/)
+- [LinkedIn](https://www.linkedin.com/in/emmanuel-baguemzanr%C3%A9-70516838b/)
+- [Upwork](https://www.upwork.com/freelancers/~0146112ec49240bc82) : profil freelance
+- [Freelancer.com](https://www.freelancer.com/u/authentiques) : profil freelance
+- [GitHub authentiquestudioweb](https://github.com/authentiquestudioweb/)
+- [GitHub AUthENTIQUEyeager](https://github.com/AUthENTIQUEyeager)
